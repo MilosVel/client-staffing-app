@@ -1,0 +1,8 @@
+export const OCCUPATION_TYPE = {
+  TIME_OFF: 'TIME_OFF',
+  SHIFT_ENGAGEMENT: 'SHIFT_ENGAGEMENT',
+} as const;
+
+export const REQUEST_TYPE = {
+  UNUSED_BREAK: 'UNUSED_BREAK',
+};

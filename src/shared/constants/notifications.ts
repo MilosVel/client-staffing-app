@@ -1,0 +1,2 @@
+export const NOTIFICATIONS_BADGE_LIMIT = 25;
+export const NOTIFICATIONS_REFETCH_INTERVAL = 1000 * 60; // 1 minute
